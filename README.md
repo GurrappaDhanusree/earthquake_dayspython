@@ -17,3 +17,26 @@ I am learning Python step by step.
     3. Swapped two variable values without using a third variable
 - Used sep and end in print() to print on the same line
 - Learned about Identifiers - Valid and Invalid identifiers
+
+# Python Learning - Day 3
+
+## Today's Work - 14 Dec 2026
+
+### 1. class_work.py
+- Indentation
+- Basic Data Types:
+    - int - marks = 65
+    - float - Salary = 9.7, SGPA = 8.0
+    - bool - True / False
+    - complex - 8+6j
+    - None - Name = None
+
+### 2. values_at_Runtime.py
+- How to take values at runtime using input()
+- Example: Age = int(input("enter your age:"))
+- Learned difference between str, int using type()
+
+## What I Learned
+- Keywords like `and` cannot be used as variable names
+- How to fix SyntaxError
+- How to push single file using Git Bash

@@ -14,13 +14,13 @@ print(name,age,education,roll_no,sep=",",end="")
 # print(education,end=",")
 # print(roll_no)
 # #keywords
-# import keyword
-# print(keyword.kwlist)
-# a=True
-# print(a)
-# b=False
-# print(b)
-# c=None
-# print(c)
-# a=and
-# print(a)
+import keyword
+print(keyword.kwlist)
+a=True
+print(a)
+b=False
+print(b)
+c=None
+print(c)
+a=5
+print(a)

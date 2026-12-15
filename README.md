@@ -40,3 +40,21 @@ I am learning Python step by step.
 - Keywords like `and` cannot be used as variable names
 - How to fix SyntaxError
 - How to push single file using Git Bash
+
+### Day 4 - Type Conversion & Strings | 15 Dec 2026
+
+**Type Conversion:**
+- Converted `int` to `float` using `float()`
+- Converted `float` to `int` using `int()` (e.g., 6.030067 → 6)
+- Converted `int` to `str` using `str()`
+- Verified data types using `type()`
+
+**Strings - Sequence Data Type:**
+- Performed string operations: `replace()`, `upper()`, `lower()`, `title()`
+- Removed extra spaces using `strip()`, `lstrip()`, `rstrip()`
+- Accessed characters using Forward Indexing and Backward Indexing (Negative Index)
+- Extracted substrings using String Slicing
+- Checked memory address using `id()`
+
+**Files:** `day4.py`, `sequence_datatypes.py`
+

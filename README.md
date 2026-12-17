@@ -58,25 +58,26 @@ I am learning Python step by step.
 
 **Files:** `day4.py`, `sequence_datatypes.py`
 
-## Day 5 - Sequence Data Types | 16 Dec 2026
+## Day 5 & Day 6 - Sequence Data Types and Math Practice | 16 & 17 Dec 2026
 
+Completed practice for two days and pushed both days' code to GitHub on 17 Dec 2026.
+
+### 16 Dec 2026
 - Practiced sequence data types in Python
 - Learned about strings, lists, tuples and range
 - Practiced indexing and accessing elements
 
 Files: `day5.py`, `all_sequence_datatypes.py`
 
-## Day 6 - Math Programs and Python Practice | 17 Dec 2026
-
+### 17 Dec 2026
 - Practiced arithmetic operations in `math.py`
 - Solved 10 Python practice questions on my own
 - Addition, subtraction, multiplication and division
 - Calculated remainder using `%` operator
 - Calculated square using `** 2` and cube using `** 3`
 
-### What I Learned
-
-- Difference between square and cube
-- How to push code from VS Code to GitHub using `git add`, `git commit` and `git push`
-
 Files: `math.py`, `python_practice.py`
+
+### What I Learned
+- Difference between square (`** 2`) and cube (`** 3`)
+- How to push code from VS Code to GitHub using `git add`, `git commit` and `git push`

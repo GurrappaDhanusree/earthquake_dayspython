@@ -81,3 +81,31 @@ Files: `math.py`, `python_practice.py`
 ### What I Learned
 - Difference between square (`** 2`) and cube (`** 3`)
 - How to push code from VS Code to GitHub using `git add`, `git commit` and `git push`
+
+# Python Control Statements(internship class_work)
+
+This repository contains my practice work on Control Statements in Python.
+
+## Topics Covered
+
+- If Statement
+- If-Else Statement
+- Nested If-Else
+- If-Elif-Else Statement
+- Logical Operators (and, or)
+- Boolean Values (True, False)
+- Match-Case Statement
+
+## About
+
+Control statements are used to make decisions in a program based on conditions. Through this practice, I learned how Python executes different blocks of code depending on whether a condition is True or False.
+
+I also practiced checking multiple conditions using elif and matching values using match-case.
+
+## Learning Outcome
+
+- Understood how if and else work
+- Learned the difference between and and or
+- Practiced nested conditions
+- Learned to check multiple conditions using elif
+- Understood the use of match-case as an alternative for multiple conditions

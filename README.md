@@ -109,3 +109,17 @@ I also practiced checking multiple conditions using elif and matching values usi
 - Practiced nested conditions
 - Learned to check multiple conditions using elif
 - Understood the use of match-case as an alternative for multiple conditions
+
+# Python Basic Programs (19 dec 2026)
+
+This repository contains basic Python programs for practising coding and improving problem-solving skills.
+
+## Programs
+1. Even or Odd
+2. Largest of Two Numbers
+3. Sum of First N Natural Numbers
+
+## Language
+- Python
+
+**Learning Python step by step! 🚀**

@@ -122,4 +122,13 @@ This repository contains basic Python programs for practising coding and improvi
 ## Language
 - Python
 
-**Learning Python step by step! 🚀**
+**Learning Python step by step! **
+
+## Program 4: Print Numbers from 1 to 10(20 dec 2026)
+- Used a `for` loop to print numbers from 1 to 10.
+- Practiced Python loops and the `range()` function.
+
+## Program 5: Sum of First N Natural Numbers
+- Takes a number from the user.
+- Uses a `for` loop to calculate the sum of natural numbers.
+- Practiced loops and basic arithmetic operations.

@@ -132,3 +132,13 @@ This repository contains basic Python programs for practising coding and improvi
 - Takes a number from the user.
 - Uses a `for` loop to calculate the sum of natural numbers.
 - Practiced loops and basic arithmetic operations.
+
+## Program 6: Square of a Number(21 dec 2026)
+- Takes a number from the user.
+- Calculates and prints its square.
+- Practiced basic arithmetic operations.
+
+## Program 7: Factorial of a Number
+- Takes a number as input.
+- Uses a `for` loop to calculate the factorial.
+- Practiced loops and multiplication.

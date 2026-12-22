@@ -71,5 +71,3 @@ print(a^b)
 print(~a)
 print(6<<1)
 print(6>>1)
-
-

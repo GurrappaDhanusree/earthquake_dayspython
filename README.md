@@ -174,3 +174,27 @@ True
 True
 False
 ```
+# Logical Operators
+
+This program checks conditions using logical operators.
+
+**Operators Used:** `and`, `or`, `not`
+
+**Output:**
+```text
+True
+False
+False
+```
+# Membership Operators
+
+This program checks whether elements are present in a list.
+
+**Operators Used:** `in`, `not in`
+
+**Output:**
+```text
+True
+True
+True
+```

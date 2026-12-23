@@ -71,3 +71,11 @@ print(a^b)
 print(~a)
 print(6<<1)
 print(6>>1)
+#Write a Python program to perform addition, subtraction, multiplication, division, and modulus on two numbers
+a = 20
+b = 10
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+print("Modulus:", a % b)

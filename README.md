@@ -142,3 +142,20 @@ This repository contains basic Python programs for practising coding and improvi
 - Takes a number as input.
 - Uses a `for` loop to calculate the factorial.
 - Practiced loops and multiplication.
+  
+**(22 dec 2026) used operators**
+
+# Arithmetic Operators(23 dec 2026)
+
+This program performs basic arithmetic operations using two numbers.
+
+**Operators Used:** `+`, `-`, `*`, `/`, `%`
+
+**Output:**
+```text
+Addition: 30
+Subtraction: 10
+Multiplication: 200
+Division: 2.0
+Modulus: 0
+```

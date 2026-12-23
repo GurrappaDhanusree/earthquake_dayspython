@@ -88,3 +88,13 @@ print(a == b)
 print(a != b)
 print(a >= b)
 print(a <= b)
+#Write a Python program to check whether a number is between 10 and 50 using logical operators.
+num = 25
+print(num > 10 and num < 50)
+print(num < 10 or num > 50)
+print(not(num > 10))
+#Write a Python program to check whether an element exists in a list using membership operators.
+fruits = ["apple", "banana", "mango", "orange"]
+print("apple" in fruits)
+print("grapes" not in fruits)
+print("mango" in fruits)

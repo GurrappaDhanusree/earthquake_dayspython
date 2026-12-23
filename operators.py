@@ -79,3 +79,12 @@ print("Subtraction:", a - b)
 print("Multiplication:", a * b)
 print("Division:", a / b)
 print("Modulus:", a % b)
+#Write a Python program to compare two numbers using comparison operators.
+a = 15
+b = 10
+print(a > b)
+print(a < b)
+print(a == b)
+print(a != b)
+print(a >= b)
+print(a <= b)

@@ -159,3 +159,18 @@ Multiplication: 200
 Division: 2.0
 Modulus: 0
 ```
+# Comparison Operators
+
+This program compares two numbers using comparison operators.
+
+**Operators Used:** `>`, `<`, `==`, `!=`, `>=`, `<=`
+
+**Output:**
+```text
+True
+False
+False
+True
+True
+False
+```

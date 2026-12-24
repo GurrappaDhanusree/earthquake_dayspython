@@ -198,3 +198,23 @@ True
 True
 True
 ```
+# Python Conditional Statements – Programs(24 dec 2026
+
+## Task 1: Login System
+A simple login program that checks the entered username.
+- Correct username: `admin`
+- Displays Login Successful or Invalid Username.
+
+## Task 2: Restaurant Menu Selection
+A menu-based program that allows customers to select food.
+- 1 – Pizza
+- 2 – Burger
+- 3 – Biryani
+- Uses `if`, `elif`, and `else` to check the choice.
+
+## Concepts Used
+- Conditional Statements
+- if, elif, else
+- input()
+- int()
+- Comparison Operators (`==`)

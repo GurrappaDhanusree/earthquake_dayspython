@@ -238,3 +238,19 @@ Checks whether the entered number is even or odd using the modulus operator (`%`
 - int()
 - Comparison Operators
 - Modulus Operator (%)
+
+# Python Conditional Statements
+
+## Program 1: Even or Odd
+- Checks whether a number is even or odd.
+- Uses the modulus (`%`) operator and `if-else` statements.
+
+## Program 2: Largest of Three Numbers
+- Finds the largest among three numbers.
+- Uses comparison operators and `if-elif-else` statements.
+
+## Concepts Used
+- Conditional Statements
+- Arithmetic Operators
+- Comparison Operators
+- Logical Operators

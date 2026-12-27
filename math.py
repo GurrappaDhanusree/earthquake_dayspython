@@ -83,4 +83,19 @@ match num:
     case _ :  #bydefault
         print("no valuse is matched")
         
-     
+num = 25
+
+if num % 2 == 0:
+    print("Even Number")
+else:
+    print("Odd Number")
+a = 45
+b = 25
+c = 60
+
+if a >= b and a >= c:
+    print("Largest:", a)
+elif b >= a and b >= c:
+    print("Largest:", b)
+else:
+    print("Largest:", c)

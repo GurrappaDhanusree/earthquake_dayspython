@@ -218,3 +218,23 @@ A menu-based program that allows customers to select food.
 - input()
 - int()
 - Comparison Operators (`==`)
+
+# Python Conditional Statements – Programs(25 dec 2026)
+
+## Program 1: Student Grade Calculator
+Accepts student marks and displays the grade based on the marks.
+
+- 90 and above – Grade A
+- 75 and above – Grade B
+- 50 and above – Grade C
+- Below 50 – Fail
+
+## Program 2: Even or Odd Number
+Checks whether the entered number is even or odd using the modulus operator (`%`).
+
+## Concepts Used
+- if, elif, else
+- input()
+- int()
+- Comparison Operators
+- Modulus Operator (%)

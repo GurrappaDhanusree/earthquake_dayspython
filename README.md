@@ -254,3 +254,17 @@ Checks whether the entered number is even or odd using the modulus operator (`%`
 - Arithmetic Operators
 - Comparison Operators
 - Logical Operators
+
+# Python Program – Leap Year
+
+## Description
+A Python program to check whether a given year is a leap year or not.
+
+## Concepts Used
+- Conditional Statements
+- If, Elif, Else
+- Modulus Operator (%)
+- Comparison Operators
+
+## Output
+Leap Year

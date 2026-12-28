@@ -99,3 +99,12 @@ elif b >= a and b >= c:
     print("Largest:", b)
 else:
     print("Largest:", c)
+year = 2024
+if year % 400 == 0:
+    print("Leap Year")
+elif year % 100 == 0:
+    print("Not a Leap Year")
+elif year % 4 == 0:
+    print("Leap Year")
+else:
+    print("Not a Leap Year")

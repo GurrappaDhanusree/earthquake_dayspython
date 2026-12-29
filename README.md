@@ -268,3 +268,16 @@ A Python program to check whether a given year is a leap year or not.
 
 ## Output
 Leap Year
+# Python Program – Prime Number
+
+## Description
+A Python program to check whether a given number is prime or not.
+
+## Concepts Used
+- For Loop
+- If-Else Statements
+- Modulus Operator (%)
+- Counter Variable
+
+## Output
+Prime Number

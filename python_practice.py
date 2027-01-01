@@ -59,5 +59,24 @@ num1=6
 num2=3
 cube=num1 ** num2
 print("cube:",cube)
+####
+num = -10
+if num > 0:
+    print("Positive Number")
+elif num < 0:
+    print("Negative Number")
+else:
+    print("Zero")
+###
+a = 25
+b = 40
+c = 15
+
+if a >= b and a >= c:
+    print("Largest number is:", a)
+elif b >= a and b >= c:
+    print("Largest number is:", b)
+else:
+    print("Largest number is:", c)
 
 

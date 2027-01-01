@@ -280,4 +280,21 @@ A Python program to check whether a given number is prime or not.
 - Counter Variable
 
 ## Output
-Prime Number
+Prime Number# Python Programs – Conditional Statements
+
+## Program 1: Positive, Negative or Zero
+- Checks whether a number is positive, negative, or zero.
+- Uses `if`, `elif`, and `else` statements.
+
+## Program 2: Largest of Three Numbers
+- Finds the largest among three numbers.
+- Uses conditional statements and logical operators.
+
+## Concepts Used
+- Variables
+- Comparison Operators
+- Logical Operators
+- Conditional Statements
+
+## Language
+Python
